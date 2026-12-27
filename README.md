@@ -15,6 +15,7 @@ Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CO
 - [Coding](#coding)
 - [Search and Retrieval](#search-and-retrieval)
 - [Memory and Context](#memory-and-context)
+- [Documents and Data](#documents-and-data)
 - [Images](#images)
 - [Video](#video)
 - [Safety and Security](#safety-and-security)
@@ -22,6 +23,7 @@ Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CO
 
 ## Chat and Assistants
 
+- [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - Desktop and self-hosted app for chatting with your documents and running AI agents, using local or cloud models. `MIT`
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Personal agent for your laptop or server that remembers preferences, turns complex tasks into reusable skills and works with any model. `MIT`
 - [LearnHarness](https://github.com/amosblomqvist/learnharness) - Desktop tutor that uses AI models to assess what you know, then teaches and drills difficult subjects, keeping a local knowledge graph. `AGPL-3.0`
 - [Nod](https://github.com/n8n-io/nod) - Personal agent with its own computer and browser that does errands across email, calendar and websites, asking approval before acting for you. `Apache-2.0`
@@ -34,6 +36,7 @@ Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CO
 
 ## Training and Fine-Tuning
 
+- [autoresearch](https://github.com/karpathy/autoresearch) - Lets an AI agent repeatedly edit and test LLM training code on one NVIDIA GPU, keeping changes that improve results. `MIT`
 - [Unsloth](https://github.com/unslothai/unsloth) - Runs and trains LLMs, diffusion and audio models on your own hardware, through a desktop app for Windows, macOS and Linux. `Apache-2.0`
 
 ## Agents and Automation
@@ -43,6 +46,9 @@ Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CO
 - [DeerFlow](https://github.com/bytedance/deer-flow) - Agent harness that researches, codes and creates over long tasks, coordinating sub-agents with memory, sandboxes and extensible skills. `MIT`
 - [Dify](https://github.com/langgenius/dify) - Self-hostable workspace for building and publishing AI agents, chatbots, workflows and document question-answering apps with many model providers. `Dify Open Source License` (source-available)
 - [Harness²](https://github.com/google-research/harness2) - Research framework that improves an agent's prompts, tools, memory and skills from trial runs, without changing model weights. `Apache-2.0`
+- [LangChain](https://github.com/langchain-ai/langchain) - Python framework for building agents and LLM applications, with interchangeable models, tools, vector stores and many integrations. `MIT`
+- [Langflow](https://github.com/langflow-ai/langflow) - Visual builder for AI agents and workflows, customizable in Python, that serves each flow as an API or MCP tool. `MIT`
+- [LangGraph](https://github.com/langchain-ai/langgraph) - Low-level Python framework for long-running, stateful agents, with resumable execution, memory and human approval steps. `MIT`
 - [Letta](https://github.com/letta-ai/letta-code) - Runs agents that keep memory across sessions and rewrite their own context to improve, from a terminal, server or chat apps. `Apache-2.0`
 - [n8n](https://github.com/n8n-io/n8n) - Self-hostable platform for building AI agents and automated workflows on a visual canvas, with custom code and app integrations. `Sustainable Use License` (source-available)
 - [Paperclip](https://github.com/paperclipai/paperclip) - Self-hosted web app that organizes AI agents into teams with goals, tasks, budgets and approvals, using the agents you bring. `MIT`
@@ -50,27 +56,37 @@ Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CO
 
 ## Coding
 
+- [Agent Skills](https://github.com/addyosmani/agent-skills) - Skills and slash commands that guide coding agents through specification, planning, building, testing, review and shipping. `MIT`
+- [Archify](https://github.com/tt-a1i/archify) - Agent skill that turns ideas, plans or codebases into interactive diagrams and one-page HTML explainers. `Apache-2.0`
+- [Claw Code](https://github.com/ultraworkers/claw-code) - Rust command-line coding agent harness, built from source and maintained by AI agents as an experimental exhibit. `MIT`
 - [Cline](https://github.com/cline/cline) - Coding agent for IDEs, terminal and desktop that edits files and runs commands, also available as an SDK. `Apache-2.0`
+- [CodeGraph](https://github.com/colbymchenry/codegraph) - Indexes your codebase into a local knowledge graph that coding agents query for source, call paths and change impact. `MIT`
 - [Codex CLI](https://github.com/openai/codex) - OpenAI's coding agent that runs locally in your terminal. `Apache-2.0`
 - [ECC](https://github.com/affaan-m/ECC) - Adds agents, skills, hooks, memory and security scanning to Claude Code, Codex and other coding agents. `MIT`
 - [Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model) - Plugin for coding assistants that drafts software designs with project context, then has fresh-context reviewers find blind spots. `Apache-2.0`
 - [Graphify](https://github.com/Graphify-Labs/graphify) - Turns a codebase and its documents into a queryable knowledge graph for AI coding assistants, parsing code locally. `Apache-2.0`
 - [herdr](https://github.com/herdrdev/herdr) - Terminal runtime that keeps coding agents running in the background and shows which are working, blocked or idle. `Apache-2.0`
+- [Impeccable](https://github.com/pbakaus/impeccable) - Skills and commands that help coding agents design, critique and audit user interfaces, with rule-based checks for generic designs. `Apache-2.0`
 - [OmO](https://github.com/code-yeongyu/oh-my-openagent) - Terminal coding agent that splits large jobs across parallel agents and models, checks results and remembers past work. `Sustainable Use License` (source-available)
 - [OpenChamber](https://github.com/openchamber/openchamber) - Runs and coordinates multiple AI coding agents on your own machines, from desktop, web, mobile or VS Code. `MIT`
 - [OpenCode](https://github.com/anomalyco/opencode) - AI coding agent that reads and edits your codebase, available as a command-line tool and desktop app. `MIT`
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Self-hosted control center that runs and automates coding agents locally, in Docker or on remote servers, with any model. `MIT`
 - [Orca](https://github.com/stablyai/orca) - Runs Claude Code, Codex and other coding agents in parallel Git worktrees, with desktop and mobile apps and remote machine support. `MIT`
 - [Pi](https://github.com/earendil-works/pi) - Minimal terminal coding agent you extend with extensions, skills and themes, also usable through RPC or a TypeScript SDK. `MIT`
+- [Ponytail](https://github.com/DietrichGebert/ponytail) - Prompt and plugin that makes coding agents write only the code a task needs, reusing what already exists. `MIT`
+- [Superpowers](https://github.com/obra/superpowers) - Skills that make coding agents agree a design and plan first, then build with test-driven development and review. `MIT`
 - [T3 Code](https://github.com/pingdotgg/t3code) - Controls coding agents such as Claude Code and Codex on your machines, from desktop, web or phone. `MIT`
+- [Taste Skill](https://github.com/Leonxlnx/taste-skill) - Agent skills that help coding agents design websites and dashboards, write their copy and check results in a browser. `MIT`
 - [Zed](https://github.com/zed-industries/zed) - Code editor with a built-in AI agent, edit prediction and support for external coding agents, using hosted or local models. `GPL-3.0-or-later`
 
 ## Search and Retrieval
 
+- [Firecrawl](https://github.com/firecrawl/firecrawl) - Scrapes and crawls websites into clean Markdown for AI agents, running locally, self-hosted or through a hosted API. `AGPL-3.0`
 - [RAGFlow](https://github.com/infiniflow/ragflow) - Self-hostable retrieval-augmented generation engine that parses documents, spreadsheets and scans, then answers questions with traceable citations. `Apache-2.0`
 
 ## Memory and Context
 
+- [Caveman](https://github.com/JuliusBrussee/caveman) - Skills and a local proxy that make coding agents answer briefly and read smaller tool output, saving tokens. `Apache-2.0`
 - [Claude-Mem](https://github.com/thedotmack/claude-mem) - Records notes while coding agents such as Claude Code work, then brings relevant context into later sessions. `Apache-2.0`
 - [Cognee](https://github.com/topoteretes/cognee) - Python library that turns documents, code and conversations into a self-hosted knowledge graph that serves as long-term memory for agents. `Apache-2.0`
 - [Graphiti](https://github.com/getzep/graphiti) - Python framework that builds knowledge graphs for AI agents from conversations and data, tracking how facts change over time. `Apache-2.0`
@@ -79,6 +95,10 @@ Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CO
 - [Mem0](https://github.com/mem0ai/mem0) - Adds long-term memory to AI assistants and agents, remembering user preferences and past interactions across sessions. `Apache-2.0`
 - [OpenViking](https://github.com/volcengine/OpenViking) - Self-hostable database that stores AI agents' memories, documents and skills as a browsable virtual filesystem with semantic search. `AGPL-3.0`
 
+## Documents and Data
+
+- [TradingAgents](https://github.com/TauricResearch/TradingAgents) - Terminal agent for financial research that analyzes filings, market data and news with specialist agents and cites its figures. `Apache-2.0`
+
 ## Images
 
 - [OpenDesign](https://github.com/nexu-io/open-design) - Creates prototypes, websites, slides, images and videos from written briefs, using your coding agent or API key in a local-first workspace. `Apache-2.0`
@@ -86,6 +106,7 @@ Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CO
 ## Video
 
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - Turns HTML, CSS and media into deterministic MP4 videos, through a CLI or skills for AI coding agents. `Apache-2.0`
+- [Manim](https://github.com/ManimCommunity/manim) - Python library that renders precise mathematical and explanatory animations from code. `MIT`
 - [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - Lets your AI coding assistant produce videos from plain-language prompts, handling research, script, assets, editing and rendering. `AGPL-3.0`
 - [Remotion](https://github.com/remotion-dev/remotion) - Makes videos with React code, a visual editor or coding agents, and renders them in batches on your own infrastructure. `Remotion License` (source-available)
 - [YouTube Agent Skill](https://github.com/Jakeschincariol/youtube-agent-skill) - Claude skills for YouTube channels that write scripts and titles, plan edits, cut Shorts and analyze audience retention. `MIT`
@@ -98,8 +119,11 @@ Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CO
 
 - [Agentic Awesome Skills](https://github.com/sickn33/agentic-awesome-skills) - Library of installable instruction files that teach AI coding agents repeatable tasks, with a CLI and MCP server for finding them. `MIT AND CC-BY-4.0`
 - [Anthropic Skills](https://github.com/anthropics/skills) - Example instruction folders that teach Claude tasks such as editing office documents, designing and testing web apps, plus the Agent Skills specification. `Apache-2.0`
+- [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) - Collection of design system files modeled on popular websites, which coding agents follow to build matching interfaces. `MIT`
 - [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - Collection of runnable templates for AI agents, agent skills and retrieval-augmented generation apps using hosted or open-source models. `Apache-2.0`
+- [Claude Code Best Practice](https://github.com/shanraisshan/claude-code-best-practice) - Collection of Claude Code tips, feature references, example configurations and development workflows. `MIT`
 - [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) - Agent skills that teach coding agents and assistants to work with Obsidian notes, Markdown, Bases and JSON Canvas files. `MIT`
+- [Skills for Real Engineers](https://github.com/mattpocock/skills) - Matt Pocock's small, adaptable agent skills for clarifying plans, writing specs, test-driven development, debugging and code review. `MIT`
 - [The Agency](https://github.com/msitarzewski/agency-agents) - Collection of specialist AI agent definitions for engineering, marketing and other roles, installable into Claude Code, Cursor, Codex and more. `MIT`
 
 ## License
