@@ -1,0 +1,16 @@
+name: Report a problem
+description: Dead link, license change or wrong description
+labels: [bug]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong?
+    validations:
+      required: true

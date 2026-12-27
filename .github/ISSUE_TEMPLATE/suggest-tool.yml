@@ -1,0 +1,17 @@
+name: Suggest a tool
+description: Propose an open source or source-available AI tool
+title: "Add: "
+labels: [enhancement]
+body:
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What does it do?
+      description: One or two sentences. Say if it's your own project.

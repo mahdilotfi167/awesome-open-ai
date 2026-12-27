@@ -73,7 +73,7 @@ Example:
 
 - Put each tool in one section, the category matching its main use.
 - `README.md` has only the sections that contain tools. When you add the first tool of a category, create its `##` section and add it to "Contents".
-- Keep sections, and their links in "Contents", in the order of the table below. Sections go between "Contents" and "License".
+- Keep sections, and their links in "Contents", in the order of the table below. Sections go between "Contents" and "Contributing".
 - Keep entries alphabetical by name, ignoring case, with no blank lines between them.
 - Add a new category to the table only when at least three tools fit no existing one. This is the one case where you edit this file while adding tools.
 

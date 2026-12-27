@@ -1,0 +1,3 @@
+- [ ] One tool in this pull request
+- [ ] It meets the [criteria](../blob/HEAD/AGENTS.md#criteria) and isn't already listed
+- [ ] The entry follows the [format](../blob/HEAD/AGENTS.md#entry-format) and is in alphabetical order

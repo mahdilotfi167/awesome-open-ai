@@ -1,10 +1,18 @@
-# Awesome Open AI
+# Awesome Open AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of open source AI tools to do anything.
+<p align="center">
+  <img src="assets/banner.svg" alt="Open source AI tools to do anything, with every license shown" width="640">
+</p>
 
-Tools marked *source-available* publish their code, but their license restricts some uses. Check it before you rely on them.
+> Open source AI tools to do anything.
 
-Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CONTRIBUTING.md).
+Find what you want to do, pick a tool and check its license at a glance.
+
+- **Source you can read.** Every tool publishes its code. Closed products are left out.
+- **Honest licensing.** Each entry shows its license. Tools that restrict some uses are marked *source-available*.
+- **Plain descriptions.** One sentence on what the tool does, without marketing.
+
+Missing something? [Suggest a tool](https://github.com/mahdilotfi167/awesome-open-ai/issues/new?template=suggest-tool.yml). If the list saves you time, a star helps others find it.
 
 ## Contents
 
@@ -137,6 +145,6 @@ Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CO
 - [Skills for Real Engineers](https://github.com/mattpocock/skills) - Matt Pocock's small, adaptable agent skills for clarifying plans, writing specs, test-driven development, debugging and code review. `MIT`
 - [The Agency](https://github.com/msitarzewski/agency-agents) - Collection of specialist AI agent definitions for engineering, marketing and other roles, installable into Claude Code, Cursor, Codex and more. `MIT`
 
-## License
+## Contributing
 
-The list is released under [CC0 1.0](LICENSE). Each listed tool has its own license.
+Suggestions and corrections are welcome. Read the [contribution guidelines](CONTRIBUTING.md) first.
