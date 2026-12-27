@@ -18,6 +18,7 @@ Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CO
 - [Documents and Data](#documents-and-data)
 - [Images](#images)
 - [Video](#video)
+- [Speech](#speech)
 - [Safety and Security](#safety-and-security)
 - [Awesome Lists](#awesome-lists)
 
@@ -27,6 +28,7 @@ Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CO
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Personal agent for your laptop or server that remembers preferences, turns complex tasks into reusable skills and works with any model. `MIT`
 - [LearnHarness](https://github.com/amosblomqvist/learnharness) - Desktop tutor that uses AI models to assess what you know, then teaches and drills difficult subjects, keeping a local knowledge graph. `AGPL-3.0`
 - [Nod](https://github.com/n8n-io/nod) - Personal agent with its own computer and browser that does errands across email, calendar and websites, asking approval before acting for you. `Apache-2.0`
+- [Open WebUI](https://github.com/open-webui/open-webui) - Self-hosted web chat interface for local models through Ollama and for OpenAI-compatible APIs. `Open WebUI License` (source-available)
 - [OpenClaw](https://github.com/openclaw/openclaw) - Personal AI assistant that runs on your own devices and works through chat apps such as WhatsApp, Telegram, Slack and Discord. `MIT`
 
 ## Running Models
@@ -74,9 +76,12 @@ Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CO
 - [Orca](https://github.com/stablyai/orca) - Runs Claude Code, Codex and other coding agents in parallel Git worktrees, with desktop and mobile apps and remote machine support. `MIT`
 - [Pi](https://github.com/earendil-works/pi) - Minimal terminal coding agent you extend with extensions, skills and themes, also usable through RPC or a TypeScript SDK. `MIT`
 - [Ponytail](https://github.com/DietrichGebert/ponytail) - Prompt and plugin that makes coding agents write only the code a task needs, reusing what already exists. `MIT`
+- [REA](https://github.com/morluto/rea) - Lets coding agents reverse engineer apps, websites and native binaries locally, returning evidence, through MCP or a command line. `MIT`
+- [Spec Kit](https://github.com/github/spec-kit) - Gives AI coding agents structured processes and templates for spec-driven development, bug fixing and idea assessment. `MIT`
 - [Superpowers](https://github.com/obra/superpowers) - Skills that make coding agents agree a design and plan first, then build with test-driven development and review. `MIT`
 - [T3 Code](https://github.com/pingdotgg/t3code) - Controls coding agents such as Claude Code and Codex on your machines, from desktop, web or phone. `MIT`
 - [Taste Skill](https://github.com/Leonxlnx/taste-skill) - Agent skills that help coding agents design websites and dashboards, write their copy and check results in a browser. `MIT`
+- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - Skill that helps coding agents design interfaces using searchable styles, color palettes, font pairings and framework guidelines. `MIT`
 - [Zed](https://github.com/zed-industries/zed) - Code editor with a built-in AI agent, edit prediction and support for external coding agents, using hosted or local models. `GPL-3.0-or-later`
 
 ## Search and Retrieval
@@ -101,6 +106,7 @@ Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CO
 
 ## Images
 
+- [ComfyUI](https://github.com/Comfy-Org/ComfyUI) - Node-graph interface and API for running diffusion models locally to generate images, video, audio and 3D. `GPL-3.0`
 - [OpenDesign](https://github.com/nexu-io/open-design) - Creates prototypes, websites, slides, images and videos from written briefs, using your coding agent or API key in a local-first workspace. `Apache-2.0`
 
 ## Video
@@ -110,6 +116,10 @@ Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CO
 - [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - Lets your AI coding assistant produce videos from plain-language prompts, handling research, script, assets, editing and rendering. `AGPL-3.0`
 - [Remotion](https://github.com/remotion-dev/remotion) - Makes videos with React code, a visual editor or coding agents, and renders them in batches on your own infrastructure. `Remotion License` (source-available)
 - [YouTube Agent Skill](https://github.com/Jakeschincariol/youtube-agent-skill) - Claude skills for YouTube channels that write scripts and titles, plan edits, cut Shorts and analyze audience retention. `MIT`
+
+## Speech
+
+- [Whisper](https://github.com/openai/whisper) - Transcribes speech in many languages, identifies the language and translates it into English, as a command line tool or Python library. `MIT`
 
 ## Safety and Security
 
@@ -123,6 +133,7 @@ Find what you want to do, then pick a tool. To add one, see [CONTRIBUTING.md](CO
 - [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - Collection of runnable templates for AI agents, agent skills and retrieval-augmented generation apps using hosted or open-source models. `Apache-2.0`
 - [Claude Code Best Practice](https://github.com/shanraisshan/claude-code-best-practice) - Collection of Claude Code tips, feature references, example configurations and development workflows. `MIT`
 - [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) - Agent skills that teach coding agents and assistants to work with Obsidian notes, Markdown, Bases and JSON Canvas files. `MIT`
+- [prompts.chat](https://github.com/f/prompts.chat) - Community library of prompts for AI chat models, browsable online or self-hosted as your own private library. `MIT and CC0-1.0`
 - [Skills for Real Engineers](https://github.com/mattpocock/skills) - Matt Pocock's small, adaptable agent skills for clarifying plans, writing specs, test-driven development, debugging and code review. `MIT`
 - [The Agency](https://github.com/msitarzewski/agency-agents) - Collection of specialist AI agent definitions for engineering, marketing and other roles, installable into Claude Code, Cursor, Codex and more. `MIT`
 
