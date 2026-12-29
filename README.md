@@ -62,6 +62,7 @@ Missing something? [Suggest a tool](https://github.com/mahdilotfi167/awesome-ope
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Low-level Python framework for long-running, stateful agents, with resumable execution, memory and human approval steps. `MIT`
 - [Letta](https://github.com/letta-ai/letta-code) - Runs agents that keep memory across sessions and rewrite their own context to improve, from a terminal, server or chat apps. `Apache-2.0`
 - [n8n](https://github.com/n8n-io/n8n) - Self-hostable platform for building AI agents and automated workflows on a visual canvas, with custom code and app integrations. `Sustainable Use License` (source-available)
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop workspace that coordinates specialist AI agents to turn project goals and files into reports, slide decks, and other deliverables. `MIT`
 - [Paperclip](https://github.com/paperclipai/paperclip) - Self-hosted web app that organizes AI agents into teams with goals, tasks, budgets and approvals, using the agents you bring. `MIT`
 - [Ruflo](https://github.com/ruvnet/ruflo) - Adds multi-agent swarms, shared memory, hooks and MCP tools to Claude Code, Codex and other MCP clients. `MIT`
 
