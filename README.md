@@ -38,6 +38,7 @@ Missing something? [Suggest a tool](https://github.com/mahdilotfi167/awesome-ope
 - [Nod](https://github.com/n8n-io/nod) - Personal agent with its own computer and browser that does errands across email, calendar and websites, asking approval before acting for you. `Apache-2.0`
 - [Open WebUI](https://github.com/open-webui/open-webui) - Self-hosted web chat interface for local models through Ollama and for OpenAI-compatible APIs. `Open WebUI License` (source-available)
 - [OpenClaw](https://github.com/openclaw/openclaw) - Personal AI assistant that runs on your own devices and works through chat apps such as WhatsApp, Telegram, Slack and Discord. `MIT`
+- [OpenWork](https://github.com/different-ai/openwork) - Desktop app where AI agents work on your own files with any model, with skills and MCP servers teams can share. `MIT`
 
 ## Running Models
 
@@ -127,6 +128,8 @@ Missing something? [Suggest a tool](https://github.com/mahdilotfi167/awesome-ope
 
 ## Speech
 
+- [LiveKit](https://github.com/livekit/livekit) - Self-hostable WebRTC server that carries real-time audio, video and data between people, devices and AI agents. `Apache-2.0`
+- [tinyasr](https://github.com/dkaraush/tinyasr) - Lightweight speech recognition library with small quantized models covering 75 languages, running on mobile, desktop and in the browser. `Apache-2.0`
 - [Whisper](https://github.com/openai/whisper) - Transcribes speech in many languages, identifies the language and translates it into English, as a command line tool or Python library. `MIT`
 
 ## Safety and Security
@@ -144,6 +147,7 @@ Missing something? [Suggest a tool](https://github.com/mahdilotfi167/awesome-ope
 - [prompts.chat](https://github.com/f/prompts.chat) - Community library of prompts for AI chat models, browsable online or self-hosted as your own private library. `MIT and CC0-1.0`
 - [Skills for Real Engineers](https://github.com/mattpocock/skills) - Matt Pocock's small, adaptable agent skills for clarifying plans, writing specs, test-driven development, debugging and code review. `MIT`
 - [The Agency](https://github.com/msitarzewski/agency-agents) - Collection of specialist AI agent definitions for engineering, marketing and other roles, installable into Claude Code, Cursor, Codex and more. `MIT`
+- [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) - Vercel's skills for coding agents, covering React and React Native practices, interface and writing reviews, and Vercel deployment and optimization. `MIT`
 
 ## Contributing
 
