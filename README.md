@@ -66,6 +66,7 @@ Missing something? [Suggest a tool](https://github.com/mahdilotfi167/awesome-ope
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Low-level Python framework for long-running, stateful agents, with resumable execution, memory and human approval steps. `MIT`
 - [Letta](https://github.com/letta-ai/letta-code) - Runs agents that keep memory across sessions and rewrite their own context to improve, from a terminal, server or chat apps. `Apache-2.0`
 - [n8n](https://github.com/n8n-io/n8n) - Self-hostable platform for building AI agents and automated workflows on a visual canvas, with custom code and app integrations. `Sustainable Use License` (source-available)
+- [Novu](https://github.com/novuhq/novu) - Messaging infrastructure that lets AI agents receive and reply to messages across email, Slack, Telegram and other channels through one API. `MIT`
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop workspace that coordinates specialist AI agents to turn project goals and files into reports, slide decks, and other deliverables. `MIT`
 - [Paperclip](https://github.com/paperclipai/paperclip) - Self-hosted web app that organizes AI agents into teams with goals, tasks, budgets and approvals, using the agents you bring. `MIT`
 - [Ruflo](https://github.com/ruvnet/ruflo) - Adds multi-agent swarms, shared memory, hooks and MCP tools to Claude Code, Codex and other MCP clients. `MIT`
@@ -96,6 +97,7 @@ Missing something? [Suggest a tool](https://github.com/mahdilotfi167/awesome-ope
 - [Pi](https://github.com/earendil-works/pi) - Minimal terminal coding agent you extend with extensions, skills and themes, also usable through RPC or a TypeScript SDK. `MIT`
 - [Ponytail](https://github.com/DietrichGebert/ponytail) - Prompt and plugin that makes coding agents write only the code a task needs, reusing what already exists. `MIT`
 - [REA](https://github.com/morluto/rea) - Lets coding agents reverse engineer apps, websites and native binaries locally, returning evidence, through MCP or a command line. `MIT`
+- [React Bits](https://github.com/DavidHDev/react-bits) - Animated React component library with a built-in skill that helps coding agents choose, install and combine UI components and backgrounds. `MIT + Commons Clause License Condition v1.0` (source-available)
 - [scroll-world](https://github.com/oso95/scroll-world) - Agent skill that builds landing pages from brand briefs using AI-generated scenes and a continuous camera flight controlled by scrolling. `MIT`
 - [Spec Kit](https://github.com/github/spec-kit) - Gives AI coding agents structured processes and templates for spec-driven development, bug fixing and idea assessment. `MIT`
 - [Superpowers](https://github.com/obra/superpowers) - Skills that make coding agents agree a design and plan first, then build with test-driven development and review. `MIT`
@@ -122,6 +124,7 @@ Missing something? [Suggest a tool](https://github.com/mahdilotfi167/awesome-ope
 - [Mem0](https://github.com/mem0ai/mem0) - Adds long-term memory to AI assistants and agents, remembering user preferences and past interactions across sessions. `Apache-2.0`
 - [OpenViking](https://github.com/volcengine/OpenViking) - Self-hostable database that stores AI agents' memories, documents and skills as a browsable virtual filesystem with semantic search. `AGPL-3.0`
 - [RTK](https://github.com/rtk-ai/rtk) - Command-line tool that filters shell output before coding agents read it, saving input tokens and tracking the savings locally. `Apache-2.0 and Business Source License 1.1` (source-available)
+- [TOON](https://github.com/toon-format/toon) - TypeScript library and CLI that convert JSON into a compact, lossless format designed to use fewer tokens in LLM prompts. `MIT`
 
 ## Documents and Data
 
