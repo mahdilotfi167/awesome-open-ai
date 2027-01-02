@@ -4,15 +4,23 @@
   <img src="assets/banner.svg" alt="Open source AI tools to do anything, with every license shown" width="640">
 </p>
 
-> Open source AI tools to do anything.
+> Open source AI tools and recipes to do anything.
 
-Find what you want to do, pick a tool and check its license at a glance.
+[Browse tools](#contents) to check their licenses at a glance, or [explore recipes](recipes/README.md) to see how they work together.
 
 - **Source you can read.** Every tool publishes its code. Closed products are left out.
 - **Honest licensing.** Each entry shows its license. Tools that restrict some uses are marked *source-available*.
 - **Plain descriptions.** One sentence on what the tool does, without marketing.
 
 Missing something? [Suggest a tool](https://github.com/mahdilotfi167/awesome-open-ai/issues/new?template=suggest-tool.yml). If the list saves you time, a star helps others find it.
+
+## Recipes
+
+Start with a working example brief, then adapt the prompts to your project. These first recipes are drafts awaiting hands-on testing.
+
+- [Build a responsive landing page](recipes/coding/landing-page.md) with Taste Skill, Anthropic Frontend Design and Vercel Web Interface Guidelines.
+- [Improve form errors](recipes/coding/form-errors.md) so people can find and fix invalid fields.
+- [Write a useful empty state](recipes/coding/empty-state.md) that points people to their first action.
 
 ## Contents
 

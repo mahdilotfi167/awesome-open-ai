@@ -96,6 +96,15 @@ Example:
 | Safety and Security | Guardrails, red teaming and AI-assisted security |
 | Awesome Lists | Curated AI-related lists and collections, such as agent skills, prompts or tools |
 
+## Recipes
+
+Recipes live in `recipes/`, separate from tool entries. Use [the template](recipes/_template.md) and index each recipe once by outcome. Keep featured recipes above Contents in the root README.
+
+- Combine at least two tools or skills that meet the tool criteria. Verify the specific components and their licenses upstream.
+- Explain what each contributes, how its output feeds the next step and how to resolve conflicting guidance.
+- Include setup, costs, data sharing, a reusable prompt or commands, sample input, expected output and observable checks.
+- Mark untested workflows as drafts. Only mark a recipe tested after a complete run; record the date, environment, component revisions and observed results. Recheck after material changes.
+
 ## Scope
 
 Make only the change asked for. Don't commit or push unless asked.
