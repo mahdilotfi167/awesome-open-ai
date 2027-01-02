@@ -55,6 +55,7 @@ Missing something? [Suggest a tool](https://github.com/mahdilotfi167/awesome-ope
 
 ## Agents and Automation
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Shared MCP chat rooms, mention wakes, local SQLite hub, and TypeScript/Python SDKs for coordinating multiple AI agents across coding harnesses and hosted rooms. `Apache-2.0`
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Self-hostable platform where specialist AI agents handle research, content, sales and recurring work across connected apps. `PolyForm Shield and MIT` (source-available)
 - [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) - Turns a research topic into a draft paper by surveying literature, running sandboxed experiments and compiling results, with optional human checkpoints. `MIT`
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Python framework for building teams of role-based AI agents and event-driven workflows. `MIT`
